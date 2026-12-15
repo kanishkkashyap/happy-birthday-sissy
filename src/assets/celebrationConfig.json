@@ -1,0 +1,55 @@
+{
+  "recipientName": "Sissy",
+  "senderName": "Always Yours",
+  "belatedBadge": "1 Day Late, Twice the Love",
+  "giftSubtitle": "I know I'm 1 day late and I'm truly sorry, Sissy—this surprise is packed with extra love just for you. Tap to unwrap!",
+  "wallSubtitle": "1 Day Late · Endless Love for You",
+  "letterBadge": "A Belated Birthday & Apology Note",
+  "letterHeading": "For My Dearest",
+  "letterEdition": "1 Day Late, Infinite Love · Belated Birthday Edition",
+  "letterBody": "Dear {name},\n\nFirst of all, I am so, so sorry for being a day late with your birthday wishes! No excuse is good enough—you deserve to be celebrated right at midnight and every single day after.\n\nEven though this surprise is 1 day late, my love for you is never late. Growing up with you, sharing laughs, silly fights, late-night talks, and endless memories is one of the best parts of my life. You have the warmest heart, the brightest smile, and a spark that lights up every room you walk into.\n\nPlease forgive me for being a day late—and let this belated celebration be our excuse to keep celebrating you all week long!\n\nWishing you a year overflowing with happiness, big dreams coming true, and all the joy you bring into our lives. Happy Belated Birthday, Sissy!",
+  "letterSignoffPrefix": "Sorry I'm a day late — with all my love,",
+  "companionMessages": [
+    "Happy Belated Birthday, {name}! 🎉 So sorry I'm 1 day late!",
+    "1 day late, but packed with twice the love just for you, Sissy! 💛",
+    "Tap the wax-sealed envelope among the photos to read my letter! 💌",
+    "Look at these favorite memories of the best Sissy ever! 😍",
+    "Please forgive me for being a day late—cake makes everything better, right? 🎂",
+    "Every laugh and moment with you means the world to me! ✨",
+    "Keep shining always, Birthday Queen! 👑"
+  ],
+  "memories": [
+    {
+      "id": "sister-1",
+      "title": "Forever My Favorite ✨",
+      "date": "Best Sissy",
+      "note": "You bring so much warmth, laughter, and light everywhere you go. Lucky every single day to call you my Sissy!",
+      "illustrationType": "radiance",
+      "accentColor": "#f59e0b"
+    },
+    {
+      "id": "sister-2",
+      "title": "Golden Memories 📸",
+      "date": "Candid Smiles",
+      "note": "One of my absolute favorite photos of you—that smile makes even ordinary days feel like a celebration.",
+      "illustrationType": "candid",
+      "accentColor": "#ec4899"
+    },
+    {
+      "id": "sister-3",
+      "title": "Always Shining 💛",
+      "date": "Pure Joy",
+      "note": "Even though I'm a day late saying it, Sissy, I hope this year gives you a thousand more reasons to smile just like this.",
+      "illustrationType": "glow",
+      "accentColor": "#ef4444"
+    },
+    {
+      "id": "sister-4",
+      "title": "Partner in Crime 🌟",
+      "date": "Happy Belated Birthday",
+      "note": "From silly jokes to late-night talks and always having each other's backs—sorry again for being 1 day late, Sissy! Love you tons!",
+      "illustrationType": "bond",
+      "accentColor": "#d97706"
+    }
+  ]
+}

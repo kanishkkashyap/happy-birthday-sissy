@@ -1,0 +1,10 @@
+{
+  "name": "Tanya's Birthday Celebration",
+  "description": "An interactive festive birthday celebration experience for Tanya with mystery gift box, digital candle blowing, interactive memory wall, companion guide, and celebratory music.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

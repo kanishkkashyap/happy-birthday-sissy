@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-festive {
+    font-family: 'Pacifico', cursive;
+  }
+  .font-display {
+    font-family: 'Outfit', sans-serif;
+  }
+  .font-body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Traditional Bandhani / Rangoli festive dot pattern */
+.festive-pattern {
+  background-image: 
+    radial-gradient(rgba(255, 215, 0, 0.22) 2px, transparent 2.5px),
+    radial-gradient(rgba(255, 255, 255, 0.18) 2px, transparent 2.5px);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
+}
+
+/* Wiggle animation */
+@keyframes festive-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-7deg) scale(1.02); }
+  40% { transform: rotate(6deg) scale(1.02); }
+  60% { transform: rotate(-5deg); }
+  80% { transform: rotate(4deg); }
+}
+
+.animate-festive-wiggle {
+  animation: festive-wiggle 1.2s ease-in-out infinite;
+}
+
+/* Candle flame animations */
+@keyframes flame-flicker {
+  0% { transform: scale(1) rotate(-2deg); }
+  50% { transform: scale(1.08, 1.15) rotate(1deg); }
+  100% { transform: scale(0.96, 0.98) rotate(3deg); }
+}
+
+@keyframes flame-blow {
+  0% { transform: scale(0.7, 0.6) translate(-8px, 4px) rotate(-20deg); opacity: 0.8; }
+  50% { transform: scale(0.6, 0.5) translate(8px, 2px) rotate(22deg); opacity: 0.6; }
+  100% { transform: scale(0.5, 0.4) translate(-4px, 6px) rotate(-15deg); opacity: 0.5; }
+}
+
+.candle-flame {
+  background: radial-gradient(ellipse at center, #ffffff 0%, #fff700 25%, #ff7b00 65%, rgba(255,100,0,0) 100%);
+  border-radius: 50% 50% 25% 25%;
+  box-shadow: 0 0 24px 10px rgba(255, 140, 0, 0.8), 0 0 60px 25px rgba(255, 200, 0, 0.4);
+  animation: flame-flicker 0.45s ease-in-out infinite alternate;
+  transform-origin: bottom center;
+}
+
+.candle-flame-blowing {
+  animation: flame-blow 0.12s infinite alternate !important;
+}
+
+/* Petal tumbling animation */
+@keyframes petal-fall {
+  0% {
+    transform: translateY(-8vh) rotate(0deg) rotateX(0deg) rotateY(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.95;
+  }
+  90% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(108vh) rotate(720deg) rotateX(360deg) rotateY(360deg);
+    opacity: 0;
+  }
+}
+
+.petal-particle {
+  position: absolute;
+  top: -6vh;
+  pointer-events: none;
+  animation: petal-fall linear forwards;
+  z-index: 40;
+  border-radius: 16px 0 16px 0;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Floating balloon rising animation */
+@keyframes balloon-rise {
+  0% {
+    transform: translateY(115vh);
+    opacity: 0;
+  }
+  5% {
+    opacity: 0.95;
+  }
+  90% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(-28vh);
+    opacity: 0;
+  }
+}
+
+@keyframes balloon-sway {
+  0%, 100% {
+    transform: translateX(-15px) rotate(-5deg);
+  }
+  50% {
+    transform: translateX(18px) rotate(5deg);
+  }
+}
+
