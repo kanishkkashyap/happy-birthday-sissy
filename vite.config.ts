@@ -124,6 +124,9 @@ function celebrationPersistencePlugin(): Plugin {
 export default defineConfig(() => {
   return {
     base: './',
+    build: {
+      assetsInlineLimit: 204800,
+    },
     plugins: [react(), tailwindcss(), celebrationPersistencePlugin()],
     resolve: {
       alias: {

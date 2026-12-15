@@ -11,17 +11,16 @@ import { HeartfeltLetterModal } from './components/HeartfeltLetterModal';
 import { audioManager } from './utils/audio';
 import { loadSavedPhotos } from './utils/photoStorage';
 import bundledConfigData from './assets/celebrationConfig.json';
-import embeddedPhotosData from './assets/embeddedPhotos.json';
+import { BUNDLED_PHOTOS } from './utils/bundledPhotos';
 
 const CELEBRATION_CONFIG = bundledConfigData as CelebrationConfig;
-const EMBEDDED_PHOTOS = (embeddedPhotosData || {}) as Record<string, string>;
 
 export default function App() {
   const [phase, setPhase] = useState<CelebrationPhase>('gift');
   const [petalsActive, setPetalsActive] = useState<boolean>(true);
   const [isLetterOpen, setIsLetterOpen] = useState<boolean>(false);
   const [photosMap, setPhotosMap] = useState<Record<string, string>>(() => ({
-    ...EMBEDDED_PHOTOS
+    ...BUNDLED_PHOTOS
   }));
 
   // Update browser tab title dynamically
@@ -29,7 +28,7 @@ export default function App() {
     document.title = `Happy Belated Birthday, ${CELEBRATION_CONFIG.recipientName}!`;
   }, []);
 
-  // Ensure any locally cached photos are merged as fallback if embedded map is missing a slot
+  // Ensure any locally cached photos are merged only if a bundled slot is missing
   useEffect(() => {
     let mounted = true;
     async function hydratePhotos() {
